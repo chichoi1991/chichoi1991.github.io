@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-27T07:18:19.998Z",
+  "as_of": "2026-12-27T15:22:51.180Z",
   "counts": {
     "catblog29-the-case-of-the-duplicate-agents": 5,
     "catblog30-capture-conversation-transcript-at-runtime": 5,
@@ -11,6 +11,7 @@
     "ws1-0-overview": 2,
     "ws4-0-overview": 2,
     "ws4-1-create-agent": 2,
+    "academy-arecruit": 1,
     "academy-special-ops-ghostwriter": 1,
     "catblog28-copilot-ux-components-servicenow": 1,
     "cowork-lab-0-setup": 1,
@@ -32,6 +33,7 @@
     "ws1-0-overview",
     "ws4-0-overview",
     "ws4-1-create-agent",
+    "academy-arecruit",
     "academy-special-ops-ghostwriter",
     "catblog28-copilot-ux-components-servicenow",
     "cowork-lab-0-setup",
