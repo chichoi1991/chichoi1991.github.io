@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-29T11:01:59.983Z",
+  "as_of": "2026-12-29T18:51:57.582Z",
   "counts": {
     "ch0-guide-premise": 10,
     "catblog30-capture-conversation-transcript-at-runtime": 6,
@@ -19,6 +19,7 @@
     "ws4-1-create-agent": 2,
     "academy-arecruit": 1,
     "academy-recruit-03-create-a-declarative-agent-for-M365Copilot": 1,
+    "academy-recruit-08-add-adaptive-card": 1,
     "academy-special-ops-ghostwriter": 1,
     "ch1-overview": 1,
     "newcs1-whats-new": 1,
@@ -46,6 +47,7 @@
     "ws4-1-create-agent",
     "academy-arecruit",
     "academy-recruit-03-create-a-declarative-agent-for-M365Copilot",
+    "academy-recruit-08-add-adaptive-card",
     "academy-special-ops-ghostwriter",
     "ch1-overview",
     "newcs1-whats-new",
